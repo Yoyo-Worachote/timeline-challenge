@@ -37,7 +37,7 @@ js/engine/   Game logic — ไม่มี DOM, รันบน server (Node) �
   movement.js    Movement Engine: เดิน, หยุดที่ Finish, หาผู้นำ
   challenges.js  Challenge Engine: ผู้เข้าร่วม, ลำดับเข็มนาฬิกา, Sudden Death, More or Less
   game.js        Game Engine: state machine + applyAction + getView
-js/data/cards.js การ์ด 180+ ใบ (เพิ่มได้โดยต่อแถว)
+js/data/cards.js การ์ด 330+ ใบ (เพิ่มได้โดยต่อแถว)
 js/ui/           แสดงผลเท่านั้น — ส่ง action เข้า engine (เครื่องเดียว) หรือ server (ออนไลน์)
   online.js        transport: POST action + รับ view ผ่าน Server-Sent Events
 server/          online server (Python) — รัน js/engine ตัวเดิมใน V8
